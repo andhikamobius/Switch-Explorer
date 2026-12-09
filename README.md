@@ -89,3 +89,4 @@ Belum ditentukan. Rekomendasi: MIT atau Apache-2.0 (selaras dengan GPUI dan GPUI
 - Persona 3 Reload — inspirasi palet biru & gaya highlight; tidak memakai aset apa pun.
 - GPUI (Zed Industries) dan GPUI Kit (Longbridge), Apache-2.0.
 - Fluent UI System Icons (Microsoft), MIT.
+
